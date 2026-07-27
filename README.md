@@ -123,33 +123,13 @@ A modern responsive portfolio website showcasing my projects, technical skills, 
 - Tailwind CSS
 
 ---
+## 🚀 Current Focus
 
-# 📈 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Nandaninaulaa&show_icons=true&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-# 🔥 GitHub Streak
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=Nandaninaulaa&theme=tokyonight"/>
-
-</p>
-
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Nandaninaulaa&theme=tokyonight&margin-w=15"/>
-
-</p>
-
+- 🤖 Building AI-powered applications
+- 🌐 Developing Full-Stack Web Projects
+- 📚 Learning Django & Django REST Framework
+- 🧠 Solving Data Structures & Algorithms problems
+- ☁️ Exploring Cloud Computing & System Design
 ---
 
 # 🤝 Connect With Me
