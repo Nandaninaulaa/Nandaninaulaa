@@ -157,3 +157,14 @@ A modern responsive portfolio website showcasing my projects, technical skills, 
 > **"Building intelligent software that creates meaningful real-world impact through AI and modern web technologies."**
 
 ⭐ **If you like my projects, don't forget to star the repositories!**
+
+## 💖 Support My Open-Source Work
+
+I build AI-powered applications, developer tools,
+and open-source projects.
+
+Your support helps me maintain projects,
+build new features, and contribute more to the
+developer community.
+
+[❤️ Sponsor Me on GitHub](https://github.com/sponsors/Nandaninaulaa)
